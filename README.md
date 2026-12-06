@@ -26,6 +26,6 @@ I’m a third-year undergraduate at Huazhong University of Science and Technolog
 
 ## 🎧 Beyond the lab
 
-Lately I’ve got *Cheng Ye* and *Zhe Fu* on repeat. I keep coming back to *Shou Ni Suo Wang*, *Bu Wen*, *Yi Wo*, *Yuan Bu Zhi Ni Wo*, *Chi Nian* and *Wo Men De Mao Xian*.
+I love music and dream of making my own anime.
 
 Someday, I’d love to be a flying pig. 🐷
