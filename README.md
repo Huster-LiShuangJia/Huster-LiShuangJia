@@ -25,8 +25,8 @@ I’m interested in **agentic humanoids**, from action selection to whole-body c
 
 - **2026 · National Scholarship for Undergraduates** and HUST Merit Student (5/492 in the Merit Student selection).  
   本科生国家奖学金、华中科技大学三好学生（三好学生评选排名 5/492）。
-- **2026 · 28th China Robotics and AI Competition.** My teams won two national first prizes in the AI Innovation event.  
-  第 28 届中国机器人及人工智能大赛全国总决赛，随华中科技大学代表队在人工智能创新赛获得两项一等奖。
+- **2026 · 28th China Robotics and AI Competition.** I led our HUST team at the national finals, where we won two first prizes in the AI Innovation event.  
+  我带队代表华中科技大学参加第 28 届中国机器人及人工智能大赛全国总决赛，在人工智能创新赛获得两项一等奖。
 - **2026 · 8th Global Campus Artificial Intelligence Algorithm Elite Competition (AIC).** National first prizes in the Theme and Challenge tracks.  
   第 8 届全球校园人工智能算法精英大赛，算法主题赛、算法挑战赛各获全国一等奖。
 - **2025 · 19th Challenge Cup.** My team won the national grand prize in the Open Challenge Competition.  
