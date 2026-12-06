@@ -26,6 +26,6 @@ I’m a third-year undergraduate at Huazhong University of Science and Technolog
 
 ## 🎧 Beyond the lab
 
-I love music and dream of making my own anime.
+I love music, enjoy turning my ideas into designs and dream of making my own anime.
 
 I’d like to be both a rising star and a flying pig. Maybe I’ll call my anime *Rising Star* and cast myself as the pig. 🐷✨
