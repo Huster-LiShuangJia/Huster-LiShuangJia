@@ -26,4 +26,4 @@ I’m a third-year undergraduate at Huazhong University of Science and Technolog
 
 ## 🎧 Beyond the lab
 
-Lately I’ve got Zhang Hexuan’s *Cheng Ye* and Ke Muqing’s *Zhe Fu* on repeat, instrumentals included.
+Lately I’ve got Zhang Hexuan’s *Cheng Ye* and Ke Muqing’s *Zhe Fu* on repeat.
