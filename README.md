@@ -8,9 +8,9 @@ I’m a third-year undergraduate at Huazhong University of Science and Technolog
 
 ## Research interests · 研究兴趣
 
-I’m interested in **agentic humanoids**, from action selection to whole-body control. In **loco-manipulation**, I’m especially interested in how a humanoid coordinates its steps, balance and hand contact during manipulation. With **behavioral foundation models (BFMs)**, I’m interested in how a policy can reuse motor skills learned from demonstrations and interaction across tasks. I use PyTorch, Isaac Lab and mjlab for simulation and policy training.
+My research interests are **agentic humanoids**, **loco-manipulation** and **behavioral foundation models (BFMs)**.
 
-我关注人形机器人的自主决策与全身控制。在移动操作中，我尤其关注落脚、身体平衡和手部接触之间的配合。我对行为基础模型的兴趣在于，让策略能在不同任务中复用从动作示范和交互经验中学到的技能。平时做仿真和策略训练，我常用 PyTorch、Isaac Lab 和 mjlab。
+我的研究兴趣是具备自主行动能力的人形机器人、移动操作和行为基础模型。
 
 ## Research internships · 科研实习
 
