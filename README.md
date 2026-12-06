@@ -8,28 +8,22 @@ I’m a third-year undergraduate at Huazhong University of Science and Technolog
 
 [Academic homepage](https://li2ga.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=kRmcGgcAAAAJ&hl=en) · [CV (PDF)](https://li2ga.github.io/assets/documents/Jia-Li-CV.pdf)
 
-## Research internships · 科研实习
+## Research internships
 
-- **RoboParty Lab（萝博派对）** · May 2026 – present  
+- **RoboParty Lab** · May 2026 – present  
   My research mentor is [Yitang Li](https://liyitang22.github.io/) and my academic advisor is [Hao Zhao](https://sites.google.com/view/fromandto/home).
-- **PKU-Agibot Lab, Peking University（北京大学）** · Feb – May 2026  
+- **PKU-Agibot Lab, Peking University** · Feb – May 2026  
   I was a research intern advised by [Hao Dong](https://zsdonghao.github.io/).
-- **MAIR, HUST（华中科技大学）** · Oct 2025 – Feb 2026  
+- **MAIR, HUST** · Oct 2025 – Feb 2026  
   I worked with research advisor [Zhiyuan Ma](https://aclanthology.org/people/zhiyuan-ma-5621/) and academic advisor [Jianjun Li](https://en-cs.hust.edu.cn/info/1701/1191.htm).
 
-## Selected honors · 代表性荣誉
+## Selected honors
 
-- **2026 · National Scholarship for Undergraduates** and HUST Merit Student (5/492 in the Merit Student selection).  
-  本科生国家奖学金、华中科技大学三好学生（三好学生评选排名 5/492）。
-- **2026 · 28th China Robotics and AI Competition.** I led our HUST team at the national finals, where we won two first prizes in the AI Innovation event.  
-  我带队代表华中科技大学参加第 28 届中国机器人及人工智能大赛全国总决赛，在人工智能创新赛获得两项一等奖。
-- **2026 · 8th Global Campus Artificial Intelligence Algorithm Elite Competition (AIC).** National first prizes in the Theme and Challenge tracks.  
-  第 8 届全球校园人工智能算法精英大赛，算法主题赛、算法挑战赛各获全国一等奖。
-- **2025 · 19th Challenge Cup.** My team won the national grand prize in the Open Challenge Competition.  
-  第十九届“挑战杯”全国大学生课外学术科技作品竞赛，团队获“揭榜挂帅”擂台赛国家级特等奖。
+- **2026 · National Scholarship for Undergraduates** and HUST Merit Student (5/492 in the Merit Student selection).
+- **2026 · 28th China Robotics and AI Competition.** I led our HUST team at the national finals, where we won two first prizes in the AI Innovation event.
+- **2026 · 8th Global Campus Artificial Intelligence Algorithm Elite Competition (AIC).** National first prizes in the Theme and Challenge tracks.
+- **2025 · 19th Challenge Cup.** My team won the national grand prize in the Open Challenge Competition.
 
-## Beyond the lab · 科研之外
+## Beyond the lab
 
-Lately I’ve got Zhang Hexuan’s *Cheng Ye* and Ke Muqing’s *Zhe Fu* on repeat, instrumentals included.
-
-这阵子在循环张赫煊的《骋夜》和柯暮卿的《蛰伏》，原唱和伴奏换着听 🎧
+Lately I’ve got Zhang Hexuan’s *Cheng Ye* and Ke Muqing’s *Zhe Fu* on repeat, instrumentals included. 🎧
