@@ -1,16 +1,12 @@
 # Jia Li · 李嘉
 
+**Agentic Humanoids · Loco-Manipulation · Behavioral Foundation Models**
+
 I’m a third-year undergraduate at Huazhong University of Science and Technology (HUST) and a research intern at RoboParty Lab. I study Data Science and Big Data Technology and expect to graduate in June 2028.
 
-我在华中科技大学计算机学院读大三，专业是数据科学与大数据技术，预计 2028 年 6 月毕业。目前在萝博派对做科研实习。
+我在华中科技大学计算机学院读大三，专业是数据科学与大数据技术，预计 2028 年 6 月毕业。目前在萝博派对做科研实习。我的研究兴趣是具备自主行动能力的人形机器人、移动操作和行为基础模型。
 
 [Academic homepage · 学术主页](https://li2ga.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=kRmcGgcAAAAJ&hl=en) · [CV · 简历 (PDF)](https://li2ga.github.io/assets/documents/Jia-Li-CV.pdf)
-
-## Research interests · 研究兴趣
-
-My research interests are **agentic humanoids**, **loco-manipulation** and **behavioral foundation models (BFMs)**.
-
-我的研究兴趣是具备自主行动能力的人形机器人、移动操作和行为基础模型。
 
 ## Research internships · 科研实习
 
