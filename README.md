@@ -14,7 +14,7 @@ My research interests are **agentic humanoids**, **loco-manipulation** and **beh
 
 ## Research internships · 科研实习
 
-- **[RoboParty Lab（萝博派对）](https://lab.roboparty.com/)** · May 2026 – present  
+- **RoboParty Lab（萝博派对）** · May 2026 – present  
   My research mentor is [Yitang Li](https://liyitang22.github.io/) and my academic advisor is [Hao Zhao](https://sites.google.com/view/fromandto/home).
 - **PKU-Agibot Lab, Peking University（北京大学）** · Feb – May 2026  
   I was a research intern advised by [Hao Dong](https://zsdonghao.github.io/).
