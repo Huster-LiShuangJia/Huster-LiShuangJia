@@ -28,4 +28,4 @@ I’m a third-year undergraduate at Huazhong University of Science and Technolog
 
 I love music and dream of making my own anime.
 
-Someday, I’d love to be a flying pig. 🐷
+I’d like to be both a rising star and a flying pig. Maybe I’ll call my anime *Rising Star* and cast myself as the pig. 🐷✨
