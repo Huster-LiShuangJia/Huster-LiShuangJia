@@ -34,6 +34,6 @@ I’m interested in **agentic humanoids**, from action selection to whole-body c
 
 ## Beyond the lab · 科研之外
 
-I love music and lately I’ve been listening to *Cheng Ye* by Zhang Hexuan and *Zhe Fu* by Ke Muqing.
+Lately I’ve got Zhang Hexuan’s *Cheng Ye* and Ke Muqing’s *Zhe Fu* on repeat, instrumentals included.
 
-我喜欢听音乐，最近常听张赫煊的《骋夜》和柯暮卿的《蛰伏》。
+这阵子在循环张赫煊的《骋夜》和柯暮卿的《蛰伏》，原唱和伴奏换着听 🎧
