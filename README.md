@@ -8,7 +8,7 @@ I’m a third-year undergraduate at Huazhong University of Science and Technolog
 
 [Academic homepage](https://li2ga.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=kRmcGgcAAAAJ&hl=en) · [CV (PDF)](https://li2ga.github.io/assets/documents/Jia-Li-CV.pdf)
 
-## Research internships
+## 🤖 Research internships
 
 - **RoboParty Lab** · May 2026 – present  
   My research mentor is [Yitang Li](https://liyitang22.github.io/) and my academic advisor is [Hao Zhao](https://sites.google.com/view/fromandto/home).
@@ -17,13 +17,13 @@ I’m a third-year undergraduate at Huazhong University of Science and Technolog
 - **MAIR, HUST** · Oct 2025 – Feb 2026  
   I worked with research advisor [Zhiyuan Ma](https://aclanthology.org/people/zhiyuan-ma-5621/) and academic advisor [Jianjun Li](https://en-cs.hust.edu.cn/info/1701/1191.htm).
 
-## Selected honors
+## 🏅 Selected honors
 
 - **2026 · National Scholarship for Undergraduates** and HUST Merit Student (5/492 in the Merit Student selection).
 - **2026 · 28th China Robotics and AI Competition.** I led our HUST team at the national finals, where we won two first prizes in the AI Innovation event.
 - **2026 · 8th Global Campus Artificial Intelligence Algorithm Elite Competition (AIC).** National first prizes in the Theme and Challenge tracks.
 - **2025 · 19th Challenge Cup.** My team won the national grand prize in the Open Challenge Competition.
 
-## Beyond the lab
+## 🎧 Beyond the lab
 
-Lately I’ve got Zhang Hexuan’s *Cheng Ye* and Ke Muqing’s *Zhe Fu* on repeat, instrumentals included. 🎧
+Lately I’ve got Zhang Hexuan’s *Cheng Ye* and Ke Muqing’s *Zhe Fu* on repeat, instrumentals included.
