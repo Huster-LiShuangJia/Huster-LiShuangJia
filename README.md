@@ -6,7 +6,7 @@ I’m a third-year undergraduate at Huazhong University of Science and Technolog
 
 我在华中科技大学计算机学院读大三，预计 2028 年 6 月毕业。目前在萝博派对做科研实习。我的研究兴趣是具备自主行动能力的人形机器人、移动操作和行为基础模型。
 
-[Academic homepage · 学术主页](https://li2ga.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=kRmcGgcAAAAJ&hl=en) · [CV · 简历 (PDF)](https://li2ga.github.io/assets/documents/Jia-Li-CV.pdf)
+[Academic homepage](https://li2ga.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=kRmcGgcAAAAJ&hl=en) · [CV (PDF)](https://li2ga.github.io/assets/documents/Jia-Li-CV.pdf)
 
 ## Research internships · 科研实习
 
