@@ -32,8 +32,16 @@ I’m interested in **agentic humanoids**, from action selection to whole-body c
 - **2025 · 19th Challenge Cup.** My team won the national grand prize in the Open Challenge Competition.  
   第十九届“挑战杯”全国大学生课外学术科技作品竞赛，团队获“揭榜挂帅”擂台赛国家级特等奖。
 
----
+## Beyond the lab · 科研之外
 
-I served as my class’s academic affairs representative in 2024–25. I’ve also logged more than 66 hours of volunteer service, including guiding patients at a hospital and helping at a botanical garden.
+Two animated series I keep coming back to are *Battle Through the Heavens* and *Martial Universe*. In a flame-lotus scene, my eye follows one flame as it grows, curls and fades. I love being able to see the veins in the petal through all that light. In the closing credits of the live-action *Hikaru no Go*, it’s the lettering drifting upward with the music that draws me in. I keep both the vocal and instrumental versions of its theme *Our Adventure* in my playlist.
 
-2024 至 2025 学年，我担任班级学习委员。我也做过医院导诊和植物园义工，累计志愿服务 66 余小时。
+我喜欢《斗破苍穹》和《武动乾坤》。看一朵火莲凝起来，我的目光会跟着一缕火舌，看它从花瓣边缘长出、卷起、消散。隔着火光还能看清花瓣的纹理，是我尤其喜欢的细节。《棋魂》网剧的片尾我也很喜欢，歌声响起来，背景里的字慢慢往上走。《我们的冒险》的原唱和伴奏我都留着听。
+
+The imagery in terms from BaZi and Zi Wei Dou Shu also fascinates me. When a name catches my attention, I like finding where it came from and how it was originally used.
+
+我对八字和紫微斗数里的古籍用语也感兴趣。遇到“机月同梁”这样的名字，我会想知道它出自哪里，原本怎样使用。
+
+As my class’s academic affairs representative in 2024–25, I worked with a teaching assistant to start a linear algebra Q&A group for three classes. I’ve also logged more than 66 hours of volunteer service, including guiding patients at a hospital and helping at a botanical garden.
+
+2024 至 2025 学年担任学习委员时，我主动联系助教，给三个班建了线性代数答疑群。我也做过医院导诊和植物园义工，累计志愿服务 66 余小时。
