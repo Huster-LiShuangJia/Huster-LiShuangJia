@@ -39,11 +39,11 @@ class JiaLi:
 
 *Public repositories with verified commits or merged pull requests by `@Huster-LiShuangJia`:*
 
-| Repository | Stars | Verified Contributions |
+| Repository | Stars / Downloads | Verified Contributions |
 | --- | :---: | --- |
+| [**Prism-Shadow/penguin-harness-apps**](https://github.com/Prism-Shadow/penguin-harness-apps) | ![](https://img.shields.io/npm/dw/%40penguinharness%2Fpybot-workbench?style=flat-square&label=npm&color=b5652a) | Merged PR [`#53`](https://github.com/Prism-Shadow/penguin-harness-apps/pull/53): authored and published [`@penguinharness/pybot-workbench`](https://www.npmjs.com/package/@penguinharness/pybot-workbench) (pure-Python rule-bot self-evolution workbench) to the official [PenguinHarness](https://github.com/Prism-Shadow/penguin-harness) App Center & npm |
 | [**Prism-Shadow/awesome-rsi**](https://github.com/Prism-Shadow/awesome-rsi) | ![](https://img.shields.io/github/stars/Prism-Shadow/awesome-rsi?style=flat-square&label=&color=b5652a) | 4 merged PRs ([`#96`](https://github.com/Prism-Shadow/awesome-rsi/pull/96), [`#99`](https://github.com/Prism-Shadow/awesome-rsi/pull/99), [`#100`](https://github.com/Prism-Shadow/awesome-rsi/pull/100), [`#102`](https://github.com/Prism-Shadow/awesome-rsi/pull/102)): embodied RSI taxonomy, citation verification, and unit tests |
 | [**Huster-LiShuangJia/NetAI-Lab**](https://github.com/Huster-LiShuangJia/NetAI-Lab) | ![](https://img.shields.io/github/stars/Huster-LiShuangJia/NetAI-Lab?style=flat-square&label=&color=2c3e68) | Reproducible networking & AI experiments (collective communication, α-β model, GBN/SR, ECMP, NSL-KDD) |
-| [**Huster-LiShuangJia/MajorStoryPPT**](https://github.com/Huster-LiShuangJia/MajorStoryPPT) | ![](https://img.shields.io/github/stars/Huster-LiShuangJia/MajorStoryPPT?style=flat-square&label=&color=2c3e68) | Course presentation and visual asset repository |
 
 ---
 
